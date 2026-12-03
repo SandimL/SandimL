@@ -7,7 +7,7 @@
 [![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/sandiml)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandim3012@gmail.com)
 
-Full-stack developer with **7+ years** in large-scale enterprise software. I'm the person teams bring in when something is **broken across versions**, when a **legacy ERP has to become a modern service architecture**, or when **delivery needs to go faster** — working end-to-end from **.NET/C# desktop** to **Node.js microservices** and **React**, with heavy use of **CI/CD, automation and AI-assisted development**.
+Full-stack developer with **7+ years** in large-scale enterprise software. I help teams tackle complex technical challenges, from resolving version compatibility issues and modernizing legacy ERP systems into service-oriented architectures to improving development workflows and accelerating delivery. — working end-to-end from **.NET/C# desktop** to **Node.js microservices** and **React**, with heavy use of **CI/CD, automation and AI-assisted development**.
 
 📍 Campo Grande, MS — Brazil · 🇧🇷 Portuguese (native) · 🇺🇸 English (Advanced)
 
